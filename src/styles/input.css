@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .panel {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-soft;
+  }
+
+  .btn-primary {
+    @apply inline-flex h-11 items-center justify-center rounded-lg bg-blue-700 px-6 text-sm font-bold text-white shadow-sm transition hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-200;
+  }
+
+  .metric-card {
+    @apply panel p-6;
+  }
+
+  .metric-label {
+    @apply text-[11px] font-bold uppercase tracking-[0.11em] text-slate-500;
+  }
+
+  .metric-value {
+    @apply mt-8 block text-4xl font-extrabold text-slate-950;
+  }
+
+  .question-row {
+    @apply flex items-center gap-4;
+  }
+
+  .icon-box {
+    @apply grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-slate-50 text-slate-700;
+  }
+
+  .status-pill {
+    @apply ml-3 shrink-0 rounded-full px-3 py-1 text-xs font-medium;
+  }
+}

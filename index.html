@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel da Disciplina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="min-h-screen bg-app font-sans text-slate-950 antialiased">
+    <main class="mx-auto w-full max-w-dashboard px-4 py-6 sm:px-6 lg:px-0">
+      <header class="panel flex flex-col gap-6 px-6 py-7 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h1 class="text-2xl font-extrabold text-blue-700">Painel da Disciplina</h1>
+          <p class="mt-2 text-sm text-slate-500">
+            Módulo Atual: Estruturas de Repetição e Funções
+          </p>
+        </div>
+
+        <button class="btn-primary" type="button">Publicar Novo Exercício</button>
+      </header>
+
+      <section id="metrics" class="mt-6 grid gap-6 lg:grid-cols-3" aria-label="Resumo da disciplina"></section>
+
+      <section class="panel mt-6 p-6">
+        <h2 class="text-sm font-extrabold text-slate-900">Banco de Questões Recentes</h2>
+        <div id="questions" class="mt-7 divide-y divide-slate-100"></div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>
